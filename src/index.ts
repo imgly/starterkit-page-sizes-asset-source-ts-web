@@ -41,7 +41,7 @@ CreativeEditorSDK.create('#cesdk_container', config)
     // Load the page sizes scene with pre-designed content
     await cesdk.load(`${DEMO_ASSETS_BASE_URL}/assets/page-sizes.scene`);
 
-    cesdk.ui.openPanel('//ly.img.panel/inspector/pageResize');
+    cesdk.panels.open('ly.img.panel.pageResize');
   })
   .catch((error) => {
     // eslint-disable-next-line no-console
